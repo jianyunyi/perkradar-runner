@@ -1,15 +1,15 @@
 {
-  "generatedAt": 1797710072022,
-  "lastUpdatedAt": 1797710073595,
-  "lastUpdatedLabel": "2026-12-20 03:54",
+  "generatedAt": 1797722026861,
+  "lastUpdatedAt": 1797722028513,
+  "lastUpdatedLabel": "2026-12-20 07:13",
   "nextRefreshAt": null,
   "nextRefreshLabel": null,
   "sourceHealth": {
     "ok": 7,
     "total": 7
   },
-  "activeCount": 119,
-  "newCount": 119,
+  "activeCount": 116,
+  "newCount": 116,
   "refreshInProgress": false,
   "roundStatus": "success",
   "failures": [],
@@ -17,11 +17,11 @@
     {
       "id": "linuxdo",
       "name": "LINUX DO福利羊毛",
-      "activeCount": 25,
+      "activeCount": 22,
       "lastOk": true,
       "lastError": null,
-      "lastFetched": 25,
-      "lastInserted": 25,
+      "lastFetched": 22,
+      "lastInserted": 22,
       "lastFinalUrl": "https://r.jina.ai/https://linux.do/c/welfare/36.rss",
       "quality": {
         "consecutiveFailures": 0,
@@ -136,327 +136,359 @@
   ],
   "deals": [
     {
-      "id": 77,
-      "url": "https://www.nodeseek.com/post-1142192-1",
-      "canonicalUrl": "https://www.nodeseek.com/post-1142192-1",
-      "title": "阿里云国际站不用kyc吗",
-      "summary": "不懂就问有两个老号，不用kyc绑卡就可以尝试cdt吗",
+      "id": 74,
+      "url": "https://www.nodeseek.com/post-1142245-1",
+      "canonicalUrl": "https://www.nodeseek.com/post-1142245-1",
+      "title": "京东自营iPhone 18系列国补降价，全系立减超1200元",
+      "summary": "京东自营iPhone18系列开启新品国补降价，各机型国补后均立减1200元以上。降价后，iPhone18Pro起售价调整为8758元，iPhone18ProMax起售价为9748元，iPhoneDuo起售价为14728元。活动随时可能结束，具体价格以实付款为准。",
+      "category": "免费白嫖",
+      "sourceId": "nodeseek",
+      "sourceName": "NodeSeek",
+      "publishedAt": 1797721683000,
+      "expiresAt": null,
+      "publishedLabel": "2026-12-20 07:08",
+      "expiresLabel": null,
+      "expiresSoon": false,
+      "isNew": true
+    },
+    {
+      "id": 75,
+      "url": "https://www.nodeseek.com/post-1142244-1",
+      "canonicalUrl": "https://www.nodeseek.com/post-1142244-1",
+      "title": "bero果然是至少续费8折+充赠20％叠加",
+      "summary": "约合6.67折，性价比爆棚",
+      "category": "低价优惠",
+      "sourceId": "nodeseek",
+      "sourceName": "NodeSeek",
+      "publishedAt": 1797721410000,
+      "expiresAt": null,
+      "publishedLabel": "2026-12-20 07:03",
+      "expiresLabel": null,
+      "expiresSoon": false,
+      "isNew": true
+    },
+    {
+      "id": 76,
+      "url": "https://www.nodeseek.com/post-1142243-1",
+      "canonicalUrl": "https://www.nodeseek.com/post-1142243-1",
+      "title": "Bero 今日开门活动 幸运转盘+充值多送20%",
+      "summary": "",
       "category": "其他",
       "sourceId": "nodeseek",
       "sourceName": "NodeSeek",
-      "publishedAt": 1797709611000,
+      "publishedAt": 1797721408000,
       "expiresAt": null,
-      "publishedLabel": "2026-12-20 03:46",
+      "publishedLabel": "2026-12-20 07:03",
+      "expiresLabel": null,
+      "expiresSoon": false,
+      "isNew": true
+    },
+    {
+      "id": 77,
+      "url": "https://www.nodeseek.com/post-1142242-1",
+      "canonicalUrl": "https://www.nodeseek.com/post-1142242-1",
+      "title": "bero今日开门，充赠20％+转盘抽奖",
+      "summary": "不是特价机，充赠提前了",
+      "category": "其他",
+      "sourceId": "nodeseek",
+      "sourceName": "NodeSeek",
+      "publishedAt": 1797721311000,
+      "expiresAt": null,
+      "publishedLabel": "2026-12-20 07:01",
       "expiresLabel": null,
       "expiresSoon": false,
       "isNew": true
     },
     {
       "id": 78,
-      "url": "https://www.nodeseek.com/post-1142191-1",
-      "canonicalUrl": "https://www.nodeseek.com/post-1142191-1",
-      "title": "【Codex】突然降智了，记录一下",
-      "summary": "今天两个号pro200+pro100猛蹬。然后1点的时候，一个项目突然报错，当时开着astra6.3+persistent,然后不论怎么对话一直提示这个，刚开始觉得不应该啊，一整天都用同一个模型，最有可能是上下文污染了，然后复制深度链接开了个会话让他继续改，发现越改越烂然后让他写个游戏，直接没崩住",
+      "url": "https://www.nodeseek.com/post-1142241-1",
+      "canonicalUrl": "https://www.nodeseek.com/post-1142241-1",
+      "title": "bero door20",
+      "summary": "降临节4：转动幸运轮盘！转一次，肯定能赢：信用卡或个人折扣码正等着你。直到平安夜，每次充值都能获得20%的奖励。Door20Sunday,20.DecemberAdvent4Advent4:spintheluckywheel!Spinonceandwinforsure:creditorapersonaldiscou",
       "category": "其他",
       "sourceId": "nodeseek",
       "sourceName": "NodeSeek",
-      "publishedAt": 1797709053000,
+      "publishedAt": 1797721300000,
       "expiresAt": null,
-      "publishedLabel": "2026-12-20 03:37",
+      "publishedLabel": "2026-12-20 07:01",
       "expiresLabel": null,
       "expiresSoon": false,
       "isNew": true
     },
     {
       "id": 79,
-      "url": "https://www.nodeseek.com/post-1142190-1",
-      "canonicalUrl": "https://www.nodeseek.com/post-1142190-1",
-      "title": "深夜的一些杂谈",
-      "summary": "我最近刷x和dy吧，意识到这个铜臭味太重了几乎没法看怎么越来越难看了真正有营养的内容变得很少很少在我看来有营养的无非就是一些首发的U卡的信息这张卡怎么怎么样巴拉巴拉一堆然后挂个aff也还不错以及一些什么报告比如某家高管又怎么怎么样哪家股价暴跌了就是稍微有趣的内容我的抖音现在全是那种什么ai变现贩卖ai焦虑以及就是涉",
+      "url": "https://www.nodeseek.com/post-1142240-1",
+      "canonicalUrl": "https://www.nodeseek.com/post-1142240-1",
+      "title": "gpt astra 3指纹测出为astra 2，算降智吗？",
+      "summary": "",
       "category": "其他",
       "sourceId": "nodeseek",
       "sourceName": "NodeSeek",
-      "publishedAt": 1797708933000,
+      "publishedAt": 1797720994000,
       "expiresAt": null,
-      "publishedLabel": "2026-12-20 03:35",
+      "publishedLabel": "2026-12-20 06:56",
       "expiresLabel": null,
       "expiresSoon": false,
       "isNew": true
     },
     {
       "id": 80,
-      "url": "https://www.nodeseek.com/post-1142189-1",
-      "canonicalUrl": "https://www.nodeseek.com/post-1142189-1",
-      "title": "震惊!试了下,瘸腿鸡不瘸腿了.",
-      "summary": "大佬原帖老🐔焕发第二春线路机没做到的它做到了事情是这样的-----中间省略,最后楼主语出惊人:tm卧槽一秒起播，震惊瘫坐!我内心简直是七分真、八分假、九分不靠谱，外加十二分的怀疑——这玩意儿真的专治瘸腿鸡？我把整个项目的README.md喂给了哈基米，让它帮我总结下这玩意。屏幕光标疯狂闪烁，哈基米在后台经过一番漫",
+      "url": "https://www.nodeseek.com/post-1142239-1",
+      "canonicalUrl": "https://www.nodeseek.com/post-1142239-1",
+      "title": "【车找人】港区 iCloud+ 2TB 自用车333G/人，季付 34 元，1 等 5",
+      "summary": "🐷哥最近刚换了港版iPhone，准备自己开一辆港区iCloud+2TB的车，找几位有长期需求的MJJ一起平摊成本。🚗车辆信息港区iCloud+2TB包含车主共6人，目前6缺5每人333GB季付34元官方订阅，个人自用，长期优先💰费用计算官方售价78港币/月📌上车须知港区AppleID，符合苹果家庭共享地区要",
       "category": "其他",
       "sourceId": "nodeseek",
       "sourceName": "NodeSeek",
-      "publishedAt": 1797708818000,
+      "publishedAt": 1797720891000,
       "expiresAt": null,
-      "publishedLabel": "2026-12-20 03:33",
-      "expiresLabel": null,
-      "expiresSoon": false,
-      "isNew": true
-    },
-    {
-      "id": 81,
-      "url": "https://www.nodeseek.com/post-1142188-1",
-      "canonicalUrl": "https://www.nodeseek.com/post-1142188-1",
-      "title": "发一个hdsky",
-      "summary": "",
-      "category": "其他",
-      "sourceId": "nodeseek",
-      "sourceName": "NodeSeek",
-      "publishedAt": 1797708628000,
-      "expiresAt": null,
-      "publishedLabel": "2026-12-20 03:30",
-      "expiresLabel": null,
-      "expiresSoon": false,
-      "isNew": true
-    },
-    {
-      "id": 82,
-      "url": "https://www.nodeseek.com/post-1142187-1",
-      "canonicalUrl": "https://www.nodeseek.com/post-1142187-1",
-      "title": "家人们有没有好用的无审查的类似DSH的工具",
-      "summary": "现在在用DSHU，不知道还有没有别的",
-      "category": "其他",
-      "sourceId": "nodeseek",
-      "sourceName": "NodeSeek",
-      "publishedAt": 1797708320000,
-      "expiresAt": null,
-      "publishedLabel": "2026-12-20 03:25",
-      "expiresLabel": null,
-      "expiresSoon": false,
-      "isNew": true
-    },
-    {
-      "id": 83,
-      "url": "https://www.nodeseek.com/post-1142186-1",
-      "canonicalUrl": "https://www.nodeseek.com/post-1142186-1",
-      "title": "［出]阿里云抢占CDT",
-      "summary": "明盘120，香港地区（参考市场价）",
-      "category": "其他",
-      "sourceId": "nodeseek",
-      "sourceName": "NodeSeek",
-      "publishedAt": 1797708203000,
-      "expiresAt": null,
-      "publishedLabel": "2026-12-20 03:23",
-      "expiresLabel": null,
-      "expiresSoon": false,
-      "isNew": true
-    },
-    {
-      "id": 84,
-      "url": "https://www.nodeseek.com/post-1142185-1",
-      "canonicalUrl": "https://www.nodeseek.com/post-1142185-1",
-      "title": "丢包线路的另一个选择：tsubasa 一键节点脚本 + 安卓客户端（开源）",
-      "summary": "",
-      "category": "其他",
-      "sourceId": "nodeseek",
-      "sourceName": "NodeSeek",
-      "publishedAt": 1797708151000,
-      "expiresAt": null,
-      "publishedLabel": "2026-12-20 03:22",
-      "expiresLabel": null,
-      "expiresSoon": false,
-      "isNew": true
-    },
-    {
-      "id": 85,
-      "url": "https://www.nodeseek.com/post-1142184-1",
-      "canonicalUrl": "https://www.nodeseek.com/post-1142184-1",
-      "title": "疑似Ai水贴狗，管理员是否该管管",
-      "summary": "内容为一个表情@admin",
-      "category": "其他",
-      "sourceId": "nodeseek",
-      "sourceName": "NodeSeek",
-      "publishedAt": 1797708035000,
-      "expiresAt": null,
-      "publishedLabel": "2026-12-20 03:20",
-      "expiresLabel": null,
-      "expiresSoon": false,
-      "isNew": true
-    },
-    {
-      "id": 86,
-      "url": "https://www.nodeseek.com/post-1142183-1",
-      "canonicalUrl": "https://www.nodeseek.com/post-1142183-1",
-      "title": "舒服了最近谷歌20x用的很舒服，是不是你们的3折和BUG都掉了？",
-      "summary": "目前我的3折还活着!不知道是不是我一个苹果id开了好几个的缘故，是掉了一个3折，但我又开了！",
-      "category": "低价优惠",
-      "sourceId": "nodeseek",
-      "sourceName": "NodeSeek",
-      "publishedAt": 1797707829000,
-      "expiresAt": null,
-      "publishedLabel": "2026-12-20 03:17",
-      "expiresLabel": null,
-      "expiresSoon": false,
-      "isNew": true
-    },
-    {
-      "id": 87,
-      "url": "https://www.nodeseek.com/post-1142182-1",
-      "canonicalUrl": "https://www.nodeseek.com/post-1142182-1",
-      "title": "dmit 通知说jp机柜在部署",
-      "summary": "有没有可能圣诞节部署好呢，这玩意部署能这么快吗，拉线装机",
-      "category": "其他",
-      "sourceId": "nodeseek",
-      "sourceName": "NodeSeek",
-      "publishedAt": 1797707720000,
-      "expiresAt": null,
-      "publishedLabel": "2026-12-20 03:15",
-      "expiresLabel": null,
-      "expiresSoon": false,
-      "isNew": true
-    },
-    {
-      "id": 88,
-      "url": "https://www.nodeseek.com/post-1142181-1",
-      "canonicalUrl": "https://www.nodeseek.com/post-1142181-1",
-      "title": "大量清仓MUSE 10亿老号（可打满310），价格10元（库存100多），可找同行花几块钱打满，攒点钱置办点年货，过个肥年",
-      "summary": "临时邮箱注册muse新号5元一个，接各种muse等待验证问题价格8元",
-      "category": "其他",
-      "sourceId": "nodeseek",
-      "sourceName": "NodeSeek",
-      "publishedAt": 1797707659000,
-      "expiresAt": null,
-      "publishedLabel": "2026-12-20 03:14",
-      "expiresLabel": null,
-      "expiresSoon": false,
-      "isNew": true
-    },
-    {
-      "id": 89,
-      "url": "https://www.nodeseek.com/post-1142180-1",
-      "canonicalUrl": "https://www.nodeseek.com/post-1142180-1",
-      "title": "shlii.io 这个网站真的是一坨💩，我刚注册成功猛弹公告窗口，点了几十次才关完。。。。。",
-      "summary": "😅正常人谁想看这些东西",
-      "category": "其他",
-      "sourceId": "nodeseek",
-      "sourceName": "NodeSeek",
-      "publishedAt": 1797707395000,
-      "expiresAt": null,
-      "publishedLabel": "2026-12-20 03:09",
-      "expiresLabel": null,
-      "expiresSoon": false,
-      "isNew": true
-    },
-    {
-      "id": 90,
-      "url": "https://www.nodeseek.com/post-1142179-1",
-      "canonicalUrl": "https://www.nodeseek.com/post-1142179-1",
-      "title": "vpsdazi 小白 VPS 菜单脚本",
-      "summary": "刚开好VPS不知道怎么折腾的，可以试试vpsdazi这个小白菜单脚本。主要就是新机优化、脚本合集和运维菜单这几块。新机器到手能做基础优化，常用脚本也整和到一起，不用东找西找。平时服务器维护也能直接通过菜单操作。对刚入坑的小白还算友好，不用背一堆命令，操作起来比较直观，省时又省心。GitHub：https://git",
-      "category": "其他",
-      "sourceId": "nodeseek",
-      "sourceName": "NodeSeek",
-      "publishedAt": 1797707352000,
-      "expiresAt": null,
-      "publishedLabel": "2026-12-20 03:09",
-      "expiresLabel": null,
-      "expiresSoon": false,
-      "isNew": true
-    },
-    {
-      "id": 91,
-      "url": "https://www.nodeseek.com/post-1142178-1",
-      "canonicalUrl": "https://www.nodeseek.com/post-1142178-1",
-      "title": "求购team bug号，报价",
-      "summary": "求购teambug号，报价",
-      "category": "其他",
-      "sourceId": "nodeseek",
-      "sourceName": "NodeSeek",
-      "publishedAt": 1797707289000,
-      "expiresAt": null,
-      "publishedLabel": "2026-12-20 03:08",
-      "expiresLabel": null,
-      "expiresSoon": false,
-      "isNew": true
-    },
-    {
-      "id": 92,
-      "url": "https://www.nodeseek.com/post-1142177-1",
-      "canonicalUrl": "https://www.nodeseek.com/post-1142177-1",
-      "title": "115疯了？",
-      "summary": "900永v我没看错吧，这谁敢买？",
-      "category": "其他",
-      "sourceId": "nodeseek",
-      "sourceName": "NodeSeek",
-      "publishedAt": 1797707165000,
-      "expiresAt": null,
-      "publishedLabel": "2026-12-20 03:06",
-      "expiresLabel": null,
-      "expiresSoon": false,
-      "isNew": true
-    },
-    {
-      "id": 93,
-      "url": "https://www.nodeseek.com/post-1142176-1",
-      "canonicalUrl": "https://www.nodeseek.com/post-1142176-1",
-      "title": "[出租]dartnode新机器到了,休斯顿独立服务器300/月",
-      "summary": "E5-2680v4x2DDR432Gx4SSD256GBx1Nvme2TBx1HDD12TBx1Port1Gbpsx1IPv4x1",
-      "category": "其他",
-      "sourceId": "nodeseek",
-      "sourceName": "NodeSeek",
-      "publishedAt": 1797707021000,
-      "expiresAt": null,
-      "publishedLabel": "2026-12-20 03:03",
-      "expiresLabel": null,
-      "expiresSoon": false,
-      "isNew": true
-    },
-    {
-      "id": 95,
-      "url": "https://www.nodeseek.com/post-1142174-1",
-      "canonicalUrl": "https://www.nodeseek.com/post-1142174-1",
-      "title": "收一个 RN 2C 2.5G 3T $18.66/年",
-      "summary": "有没有正好没用的，用来挂小服务，现在都涨价了毫无性价比",
-      "category": "其他",
-      "sourceId": "nodeseek",
-      "sourceName": "NodeSeek",
-      "publishedAt": 1797706839000,
-      "expiresAt": null,
-      "publishedLabel": "2026-12-20 03:00",
-      "expiresLabel": null,
-      "expiresSoon": false,
-      "isNew": true
-    },
-    {
-      "id": 94,
-      "url": "https://www.nodeseek.com/post-1142175-1",
-      "canonicalUrl": "https://www.nodeseek.com/post-1142175-1",
-      "title": "网络超时，重复发帖了，辛苦管理帮忙关一下",
-      "summary": "收一个RN2C2.5G3T$18.66/年有没有正好没用的，用来挂小服务，现在都涨价了毫无性价比",
-      "category": "其他",
-      "sourceId": "nodeseek",
-      "sourceName": "NodeSeek",
-      "publishedAt": 1797706839000,
-      "expiresAt": null,
-      "publishedLabel": "2026-12-20 03:00",
-      "expiresLabel": null,
-      "expiresSoon": false,
-      "isNew": true
-    },
-    {
-      "id": 96,
-      "url": "https://www.nodeseek.com/post-1142173-1",
-      "canonicalUrl": "https://www.nodeseek.com/post-1142173-1",
-      "title": "快讯：现在世界上所有比特币加起来不如 Anthropic 一半值钱",
-      "summary": "",
-      "category": "其他",
-      "sourceId": "nodeseek",
-      "sourceName": "NodeSeek",
-      "publishedAt": 1797706809000,
-      "expiresAt": null,
-      "publishedLabel": "2026-12-20 03:00",
+      "publishedLabel": "2026-12-20 06:54",
       "expiresLabel": null,
       "expiresSoon": false,
       "isNew": true
     },
     {
       "id": 1,
+      "url": "https://linux.do/t/topic/3393367",
+      "canonicalUrl": "https://linux.do/t/topic/3393367",
+      "title": "Geeksforgeek的GPT Plus被拒绝，求解答",
+      "summary": "",
+      "category": "其他",
+      "sourceId": "linuxdo",
+      "sourceName": "LINUX DO福利羊毛",
+      "publishedAt": 1797720124000,
+      "expiresAt": null,
+      "publishedLabel": "2026-12-20 06:42",
+      "expiresLabel": null,
+      "expiresSoon": false,
+      "isNew": true
+    },
+    {
+      "id": 81,
+      "url": "https://www.nodeseek.com/post-1142238-1",
+      "canonicalUrl": "https://www.nodeseek.com/post-1142238-1",
+      "title": "gemini 这个五十美金的套餐",
+      "summary": "这啥时候有的？",
+      "category": "会员订阅",
+      "sourceId": "nodeseek",
+      "sourceName": "NodeSeek",
+      "publishedAt": 1797719994000,
+      "expiresAt": null,
+      "publishedLabel": "2026-12-20 06:39",
+      "expiresLabel": null,
+      "expiresSoon": false,
+      "isNew": true
+    },
+    {
+      "id": 82,
+      "url": "https://www.nodeseek.com/post-1142237-1",
+      "canonicalUrl": "https://www.nodeseek.com/post-1142237-1",
+      "title": "[TQ] PPFlight US.LAX01.边角料 S Scarp",
+      "summary": "PPFlightUS.LAX01.边角料SScarp1500GB/1000Mbps20GBNvme联通好像还可以？IPv4回程IPv4大包回程UDP回程教育网回程国际互联单线程测速报告链接：https://tcpquality.ibsgss.uk/r/3w-tJ7aOQr",
+      "category": "其他",
+      "sourceId": "nodeseek",
+      "sourceName": "NodeSeek",
+      "publishedAt": 1797719971000,
+      "expiresAt": null,
+      "publishedLabel": "2026-12-20 06:39",
+      "expiresLabel": null,
+      "expiresSoon": false,
+      "isNew": true
+    },
+    {
+      "id": 83,
+      "url": "https://www.nodeseek.com/post-1142236-1",
+      "canonicalUrl": "https://www.nodeseek.com/post-1142236-1",
+      "title": "有没有护眼手机",
+      "summary": "现在用的17p感觉越来越差，稍微看一会儿就感觉疲劳。友友们有没有护眼的手机推荐下？当然其他的护眼的便携设备也可以",
+      "category": "其他",
+      "sourceId": "nodeseek",
+      "sourceName": "NodeSeek",
+      "publishedAt": 1797719658000,
+      "expiresAt": null,
+      "publishedLabel": "2026-12-20 06:34",
+      "expiresLabel": null,
+      "expiresSoon": false,
+      "isNew": true
+    },
+    {
+      "id": 84,
+      "url": "https://www.nodeseek.com/post-1142235-1",
+      "canonicalUrl": "https://www.nodeseek.com/post-1142235-1",
+      "title": "Netflix HK支持了WeChat Pay（HK）和Alipay HK",
+      "summary": "",
+      "category": "其他",
+      "sourceId": "nodeseek",
+      "sourceName": "NodeSeek",
+      "publishedAt": 1797719451000,
+      "expiresAt": null,
+      "publishedLabel": "2026-12-20 06:30",
+      "expiresLabel": null,
+      "expiresSoon": false,
+      "isNew": true
+    },
+    {
+      "id": 85,
+      "url": "https://www.nodeseek.com/post-1142234-1",
+      "canonicalUrl": "https://www.nodeseek.com/post-1142234-1",
+      "title": "vba正成为ai的非遗功能",
+      "summary": "没有ai主动用vba解决问题",
+      "category": "其他",
+      "sourceId": "nodeseek",
+      "sourceName": "NodeSeek",
+      "publishedAt": 1797719438000,
+      "expiresAt": null,
+      "publishedLabel": "2026-12-20 06:30",
+      "expiresLabel": null,
+      "expiresSoon": false,
+      "isNew": true
+    },
+    {
+      "id": 86,
+      "url": "https://www.nodeseek.com/post-1142233-1",
+      "canonicalUrl": "https://www.nodeseek.com/post-1142233-1",
+      "title": "Codex已全球重置",
+      "summary": "Tibo（@thsottiaux）预告了这次重置，按时间换算确实是北京时间12月20日（周日）早上8:00前（美西时间12月19日周六16:00PST前）落地",
+      "category": "其他",
+      "sourceId": "nodeseek",
+      "sourceName": "NodeSeek",
+      "publishedAt": 1797718923000,
+      "expiresAt": null,
+      "publishedLabel": "2026-12-20 06:22",
+      "expiresLabel": null,
+      "expiresSoon": false,
+      "isNew": true
+    },
+    {
+      "id": 87,
+      "url": "https://www.nodeseek.com/post-1142232-1",
+      "canonicalUrl": "https://www.nodeseek.com/post-1142232-1",
+      "title": "QQ音乐2026单曲播放量前50名",
+      "summary": "周杰伦占了20首，其他孙燕姿4首，林俊杰3首，薛之谦邓紫棋许嵩各两首孙燕姿是目前第一位两首破亿播放量单曲的歌手",
+      "category": "其他",
+      "sourceId": "nodeseek",
+      "sourceName": "NodeSeek",
+      "publishedAt": 1797718844000,
+      "expiresAt": null,
+      "publishedLabel": "2026-12-20 06:20",
+      "expiresLabel": null,
+      "expiresSoon": false,
+      "isNew": true
+    },
+    {
+      "id": 88,
+      "url": "https://www.nodeseek.com/post-1142231-1",
+      "canonicalUrl": "https://www.nodeseek.com/post-1142231-1",
+      "title": "nodequality测完的链接每次都一直加载打不开是什么情况",
+      "summary": "rt",
+      "category": "其他",
+      "sourceId": "nodeseek",
+      "sourceName": "NodeSeek",
+      "publishedAt": 1797718833000,
+      "expiresAt": null,
+      "publishedLabel": "2026-12-20 06:20",
+      "expiresLabel": null,
+      "expiresSoon": false,
+      "isNew": true
+    },
+    {
+      "id": 89,
+      "url": "https://www.nodeseek.com/post-1142230-1",
+      "canonicalUrl": "https://www.nodeseek.com/post-1142230-1",
+      "title": "刚刚重置了codex额度，都没有蹬完!",
+      "summary": "😂😂😂😂",
+      "category": "其他",
+      "sourceId": "nodeseek",
+      "sourceName": "NodeSeek",
+      "publishedAt": 1797718268000,
+      "expiresAt": null,
+      "publishedLabel": "2026-12-20 06:11",
+      "expiresLabel": null,
+      "expiresSoon": false,
+      "isNew": true
+    },
+    {
+      "id": 90,
+      "url": "https://www.nodeseek.com/post-1142229-1",
+      "canonicalUrl": "https://www.nodeseek.com/post-1142229-1",
+      "title": "【NQ】OVH SG",
+      "summary": "💻基本信息 硬件质量体检报告： 139.99.*.* https://github.com/xykt/HardwareQuality[",
+      "category": "其他",
+      "sourceId": "nodeseek",
+      "sourceName": "NodeSeek",
+      "publishedAt": 1797718147000,
+      "expiresAt": null,
+      "publishedLabel": "2026-12-20 06:09",
+      "expiresLabel": null,
+      "expiresSoon": false,
+      "isNew": true
+    },
+    {
+      "id": 91,
+      "url": "https://www.nodeseek.com/post-1142228-1",
+      "canonicalUrl": "https://www.nodeseek.com/post-1142228-1",
+      "title": "GPT重置了，多少mjj是没蹬完的",
+      "summary": "rt，看看多少人没蹬完的",
+      "category": "其他",
+      "sourceId": "nodeseek",
+      "sourceName": "NodeSeek",
+      "publishedAt": 1797718018000,
+      "expiresAt": null,
+      "publishedLabel": "2026-12-20 06:06",
+      "expiresLabel": null,
+      "expiresSoon": false,
+      "isNew": true
+    },
+    {
+      "id": 92,
+      "url": "https://www.nodeseek.com/post-1142227-1",
+      "canonicalUrl": "https://www.nodeseek.com/post-1142227-1",
+      "title": "求一个癫影邀请码",
+      "summary": "rt",
+      "category": "其他",
+      "sourceId": "nodeseek",
+      "sourceName": "NodeSeek",
+      "publishedAt": 1797717928000,
+      "expiresAt": null,
+      "publishedLabel": "2026-12-20 06:05",
+      "expiresLabel": null,
+      "expiresSoon": false,
+      "isNew": true
+    },
+    {
+      "id": 93,
+      "url": "https://www.nodeseek.com/post-1142226-1",
+      "canonicalUrl": "https://www.nodeseek.com/post-1142226-1",
+      "title": "GPT重置了",
+      "summary": "",
+      "category": "其他",
+      "sourceId": "nodeseek",
+      "sourceName": "NodeSeek",
+      "publishedAt": 1797717895000,
+      "expiresAt": null,
+      "publishedLabel": "2026-12-20 06:04",
+      "expiresLabel": null,
+      "expiresSoon": false,
+      "isNew": true
+    },
+    {
+      "id": 23,
+      "url": "https://www.v2ex.com/t/1265994",
+      "canonicalUrl": "https://www.v2ex.com/t/1265994",
+      "title": "分享一个多模型 API 聚合平台 CometAPI，附优缺点（含 AFF，介意勿点）",
+      "summary": "最近项目里同时要用好几家的模型，GPT、Claude、Gemini 加上 DeepSeek、Qwen 这些开源的，每家单独注册、充值、管 Key，账单也分散，挺折腾。后来试了 CometAPI，简单说下情况。 一、它是什么 和 OpenRouter 类似的 API 聚合平台，一个 Key 调 500+ 模型，文本、图像…",
+      "category": "其他",
+      "sourceId": "v2ex",
+      "sourceName": "V2EX推广",
+      "publishedAt": 1797711920000,
+      "expiresAt": null,
+      "publishedLabel": "2026-12-20 04:25",
+      "expiresLabel": null,
+      "expiresSoon": false,
+      "isNew": true
+    },
+    {
+      "id": 2,
       "url": "https://linux.do/t/topic/3393202",
       "canonicalUrl": "https://linux.do/t/topic/3393202",
       "title": "6个plus试用资格号，先到先得",
@@ -472,7 +504,7 @@
       "isNew": true
     },
     {
-      "id": 2,
+      "id": 3,
       "url": "https://linux.do/t/topic/3393193",
       "canonicalUrl": "https://linux.do/t/topic/3393193",
       "title": "Muse 还有邀请码没用完的可以来一键投递，全球新用户填你的码",
@@ -488,7 +520,7 @@
       "isNew": true
     },
     {
-      "id": 3,
+      "id": 4,
       "url": "https://linux.do/t/topic/3393176",
       "canonicalUrl": "https://linux.do/t/topic/3393176",
       "title": "用正常卡开通gemini team的，千万不要升级高级版",
@@ -504,7 +536,7 @@
       "isNew": true
     },
     {
-      "id": 4,
+      "id": 5,
       "url": "https://linux.do/t/topic/3393165",
       "canonicalUrl": "https://linux.do/t/topic/3393165",
       "title": "你说现在有人出重置号的key不 或者速刷key！！！！",
@@ -520,7 +552,7 @@
       "isNew": true
     },
     {
-      "id": 5,
+      "id": 6,
       "url": "https://linux.do/t/topic/3393109",
       "canonicalUrl": "https://linux.do/t/topic/3393109",
       "title": "【求药】求一枚馒头药邀请 · 自建 NAS 7×24 · PTzone 分享率 5.30 · 40 个种子 1.22 TB 在种",
@@ -536,7 +568,7 @@
       "isNew": true
     },
     {
-      "id": 6,
+      "id": 7,
       "url": "https://linux.do/t/topic/3393067",
       "canonicalUrl": "https://linux.do/t/topic/3393067",
       "title": "Gemini Team为了用高级模型，Kiosk & Signage Upgrade手快选成年付了",
@@ -552,7 +584,7 @@
       "isNew": true
     },
     {
-      "id": 7,
+      "id": 8,
       "url": "https://linux.do/t/topic/3393037",
       "canonicalUrl": "https://linux.do/t/topic/3393037",
       "title": "Gemini team 标准升级“高级”",
@@ -568,7 +600,7 @@
       "isNew": true
     },
     {
-      "id": 8,
+      "id": 9,
       "url": "https://linux.do/t/topic/3393029",
       "canonicalUrl": "https://linux.do/t/topic/3393029",
       "title": "gemini team 没上车的,真的可以试试MUSE",
@@ -584,23 +616,7 @@
       "isNew": true
     },
     {
-      "id": 9,
-      "url": "https://linux.do/t/topic/3392919",
-      "canonicalUrl": "https://linux.do/t/topic/3392919",
-      "title": "EPIC假日特卖第4款免费领取《千年抵抗》【仅24小时】【截止至12月21日0点】",
-      "summary": "",
-      "category": "游戏",
-      "sourceId": "linuxdo",
-      "sourceName": "LINUX DO福利羊毛",
-      "publishedAt": 1797698505000,
-      "expiresAt": null,
-      "publishedLabel": "2026-12-20 00:41",
-      "expiresLabel": null,
-      "expiresSoon": false,
-      "isNew": true
-    },
-    {
-      "id": 76,
+      "id": 73,
       "url": "https://store.epicgames.com/zh-CN/p/1000xresist-fd0537",
       "canonicalUrl": "https://store.epicgames.com/zh-CN/p/1000xresist-fd0537",
       "title": "1000xRESIST",
@@ -632,7 +648,7 @@
       "isNew": true
     },
     {
-      "id": 26,
+      "id": 24,
       "url": "https://www.v2ex.com/t/1265983",
       "canonicalUrl": "https://www.v2ex.com/t/1265983",
       "title": "阿里腾讯华为火山国内站 7 折 阿里国际/GCP 可至 65 折 AWS 新号 65 折/老号无需迁移 85 折 腾讯国际 55 折 Ai 模型最低至 4 折 CDN3900U/P",
@@ -696,7 +712,7 @@
       "isNew": true
     },
     {
-      "id": 97,
+      "id": 94,
       "url": "https://www.appinn.com/motrix-2-7-1",
       "canonicalUrl": "https://www.appinn.com/motrix-2-7-1",
       "title": "替代 aria2：开源下载工具 Motrix 2.7.1，安全更新、装进群晖/飞牛、安装插件、接入 AI",
@@ -744,7 +760,7 @@
       "isNew": true
     },
     {
-      "id": 27,
+      "id": 25,
       "url": "https://www.v2ex.com/t/1265966",
       "canonicalUrl": "https://www.v2ex.com/t/1265966",
       "title": "[推广]ChatGPT plus 会员官方正版订阅代充值 欢迎友友来这里为自己账号订阅❤",
@@ -760,7 +776,7 @@
       "isNew": true
     },
     {
-      "id": 28,
+      "id": 26,
       "url": "https://www.v2ex.com/t/1265960",
       "canonicalUrl": "https://www.v2ex.com/t/1265960",
       "title": "最新 deepseek 1214 免费薅",
@@ -792,7 +808,7 @@
       "isNew": true
     },
     {
-      "id": 29,
+      "id": 27,
       "url": "https://www.v2ex.com/t/1265953",
       "canonicalUrl": "https://www.v2ex.com/t/1265953",
       "title": "你们的 Claude API 成本最近涨了吗？",
@@ -840,7 +856,7 @@
       "isNew": true
     },
     {
-      "id": 30,
+      "id": 28,
       "url": "https://www.v2ex.com/t/1265949",
       "canonicalUrl": "https://www.v2ex.com/t/1265949",
       "title": "[茉莉 API] 注册免费送两美刀，276 个模型一个 Key，稳定的官方企业级渠道，36 个月稳定运营",
@@ -856,7 +872,7 @@
       "isNew": true
     },
     {
-      "id": 31,
+      "id": 29,
       "url": "https://www.v2ex.com/t/1265943",
       "canonicalUrl": "https://www.v2ex.com/t/1265943",
       "title": "限时特惠, CCMAX 0.6x, gemini ultra 0.4x, 满血 0 注入高缓存",
@@ -888,7 +904,7 @@
       "isNew": true
     },
     {
-      "id": 32,
+      "id": 30,
       "url": "https://www.v2ex.com/t/1265938",
       "canonicalUrl": "https://www.v2ex.com/t/1265938",
       "title": "[🎄圣诞特惠] ZooProxy 免费兑换码 + 50% OFF：静态 ISP $0.9/IP 起，动态 $0.46/GB 起",
@@ -904,7 +920,7 @@
       "isNew": true
     },
     {
-      "id": 33,
+      "id": 31,
       "url": "https://www.v2ex.com/t/1265932",
       "canonicalUrl": "https://www.v2ex.com/t/1265932",
       "title": "做了一个在浏览器里算五官比例的小工具，免费不用登录",
@@ -936,23 +952,7 @@
       "isNew": true
     },
     {
-      "id": 21,
-      "url": "https://linux.do/t/topic/3390767",
-      "canonicalUrl": "https://linux.do/t/topic/3390767",
-      "title": "【富可敌国】SoleAPI｜Gemini Helium 上线：1M 上下文与 1M 输出，输入 2.25 Credits/M，较官方价省 77% | 新人注册送 $5，回帖加群再送 $5",
-      "summary": "",
-      "category": "低价优惠",
-      "sourceId": "linuxdo",
-      "sourceName": "LINUX DO福利羊毛",
-      "publishedAt": 1797671179000,
-      "expiresAt": null,
-      "publishedLabel": "2026-12-19 17:06",
-      "expiresLabel": null,
-      "expiresSoon": false,
-      "isNew": true
-    },
-    {
-      "id": 34,
+      "id": 32,
       "url": "https://www.v2ex.com/t/1265921",
       "canonicalUrl": "https://www.v2ex.com/t/1265921",
       "title": "还没有被污染的代理 IP",
@@ -968,7 +968,7 @@
       "isNew": true
     },
     {
-      "id": 35,
+      "id": 33,
       "url": "https://www.v2ex.com/t/1265920",
       "canonicalUrl": "https://www.v2ex.com/t/1265920",
       "title": "115 原石号，可在线选号",
@@ -984,7 +984,7 @@
       "isNew": true
     },
     {
-      "id": 36,
+      "id": 34,
       "url": "https://www.v2ex.com/t/1265915",
       "canonicalUrl": "https://www.v2ex.com/t/1265915",
       "title": "自建低倍率 AI 中转站 Loomex + 自研桌面 Coding Agent（客户端享 88 折，每日签到/臻享礼遇抽奖）",
@@ -1000,7 +1000,7 @@
       "isNew": true
     },
     {
-      "id": 22,
+      "id": 21,
       "url": "https://linux.do/t/topic/3390417",
       "canonicalUrl": "https://linux.do/t/topic/3390417",
       "title": "WonderFox三款软件1年授权送出",
@@ -1016,23 +1016,7 @@
       "isNew": true
     },
     {
-      "id": 23,
-      "url": "https://linux.do/t/topic/3390136",
-      "canonicalUrl": "https://linux.do/t/topic/3390136",
-      "title": "GPT生图5000次key",
-      "summary": "",
-      "category": "其他",
-      "sourceId": "linuxdo",
-      "sourceName": "LINUX DO福利羊毛",
-      "publishedAt": 1797664778000,
-      "expiresAt": null,
-      "publishedLabel": "2026-12-19 15:19",
-      "expiresLabel": null,
-      "expiresSoon": false,
-      "isNew": true
-    },
-    {
-      "id": 24,
+      "id": 22,
       "url": "https://linux.do/t/topic/3390125",
       "canonicalUrl": "https://linux.do/t/topic/3390125",
       "title": "（结束喽）谁闲着呢？快来帮我用用我的TOKEN，就到今天16:30到期，不到一小时到期还有70%没用，快一点用",
@@ -1048,7 +1032,7 @@
       "isNew": true
     },
     {
-      "id": 37,
+      "id": 35,
       "url": "https://www.v2ex.com/t/1265906",
       "canonicalUrl": "https://www.v2ex.com/t/1265906",
       "title": "羊毛继续 自用分享 满血纯净 上车就送",
@@ -1064,23 +1048,7 @@
       "isNew": true
     },
     {
-      "id": 25,
-      "url": "https://linux.do/t/topic/3389932",
-      "canonicalUrl": "https://linux.do/t/topic/3389932",
-      "title": "【暂停两天，准备好了再回来】Mengma公益生图站（我又回来啦）哇哈哈哈哈哈",
-      "summary": "",
-      "category": "其他",
-      "sourceId": "linuxdo",
-      "sourceName": "LINUX DO福利羊毛",
-      "publishedAt": 1797662218000,
-      "expiresAt": null,
-      "publishedLabel": "2026-12-19 14:36",
-      "expiresLabel": null,
-      "expiresSoon": false,
-      "isNew": true
-    },
-    {
-      "id": 38,
+      "id": 36,
       "url": "https://www.v2ex.com/t/1265899",
       "canonicalUrl": "https://www.v2ex.com/t/1265899",
       "title": "话不多说！免费送动态住宅 IP 流量，真实家宽 IP 轮换",
@@ -1096,7 +1064,7 @@
       "isNew": true
     },
     {
-      "id": 39,
+      "id": 37,
       "url": "https://www.v2ex.com/t/1265897",
       "canonicalUrl": "https://www.v2ex.com/t/1265897",
       "title": "2026 年底才搭了个 AI 中转站，我是不是属于 49 年入国军？注册送 $2 欢迎来白嫖",
@@ -1112,7 +1080,7 @@
       "isNew": true
     },
     {
-      "id": 40,
+      "id": 38,
       "url": "https://www.v2ex.com/t/1265868",
       "canonicalUrl": "https://www.v2ex.com/t/1265868",
       "title": "[AIask]新模型 Gemini Helium 正式上线，可试吃",
@@ -1128,7 +1096,7 @@
       "isNew": true
     },
     {
-      "id": 41,
+      "id": 39,
       "url": "https://www.v2ex.com/t/1265855",
       "canonicalUrl": "https://www.v2ex.com/t/1265855",
       "title": "rust 开源项目音视频流媒体项目 xiu 发布新版本 v0.17.0，这次支持了 media over quic",
@@ -1144,7 +1112,7 @@
       "isNew": true
     },
     {
-      "id": 42,
+      "id": 40,
       "url": "https://www.v2ex.com/t/1265854",
       "canonicalUrl": "https://www.v2ex.com/t/1265854",
       "title": "[新店起步包]🧪 免费环境 + 免费自查清单｜🌱 新店起步零成本｜📉 预算紧也能跑",
@@ -1160,7 +1128,7 @@
       "isNew": true
     },
     {
-      "id": 43,
+      "id": 41,
       "url": "https://www.v2ex.com/t/1265849",
       "canonicalUrl": "https://www.v2ex.com/t/1265849",
       "title": "出美区 ChatGPT 礼品卡，$20 / $25 / $50，¥155 起，美国本地采购，自行兑换",
@@ -1176,7 +1144,7 @@
       "isNew": true
     },
     {
-      "id": 98,
+      "id": 95,
       "url": "https://www.appinn.com/immich",
       "canonicalUrl": "https://www.appinn.com/immich",
       "title": "Immich v4 发布，开源、高性能自托管相册，GitHub 收获 122k 星",
@@ -1192,7 +1160,7 @@
       "isNew": true
     },
     {
-      "id": 44,
+      "id": 42,
       "url": "https://www.v2ex.com/t/1265820",
       "canonicalUrl": "https://www.v2ex.com/t/1265820",
       "title": "GPT Plus / Pro 订阅代充值 升级 plus120",
@@ -1208,7 +1176,7 @@
       "isNew": true
     },
     {
-      "id": 107,
+      "id": 104,
       "url": "https://www.ghxi.com/magicview.html",
       "canonicalUrl": "https://www.ghxi.com/magicview.html",
       "title": "果核看图(GuoHeView) 专业看图软件 v3.6.1 Beta",
@@ -1224,7 +1192,7 @@
       "isNew": true
     },
     {
-      "id": 45,
+      "id": 43,
       "url": "https://www.v2ex.com/t/1265799",
       "canonicalUrl": "https://www.v2ex.com/t/1265799",
       "title": "omp 开始卖 token plan",
@@ -1240,7 +1208,7 @@
       "isNew": true
     },
     {
-      "id": 99,
+      "id": 96,
       "url": "https://www.appinn.com/dearmob-iphone-manager-26",
       "canonicalUrl": "https://www.appinn.com/dearmob-iphone-manager-26",
       "title": "圣诞限免：免费获得 DearMob iPhone Manager，一键解决 iPhone 手机存储空间不足问题【Windows/Mac】",
@@ -1256,7 +1224,7 @@
       "isNew": true
     },
     {
-      "id": 46,
+      "id": 44,
       "url": "https://www.v2ex.com/t/1265787",
       "canonicalUrl": "https://www.v2ex.com/t/1265787",
       "title": "支付宝大模型服务平台，白嫖一个月会员，速度薅",
@@ -1272,7 +1240,7 @@
       "isNew": true
     },
     {
-      "id": 108,
+      "id": 105,
       "url": "https://www.ghxi.com/calibre.html",
       "canonicalUrl": "https://www.ghxi.com/calibre.html",
       "title": "Calibre(阅读&转换) v9.21.0 官方版",
@@ -1288,7 +1256,7 @@
       "isNew": true
     },
     {
-      "id": 109,
+      "id": 106,
       "url": "https://www.ghxi.com/anydesk.html",
       "canonicalUrl": "https://www.ghxi.com/anydesk.html",
       "title": "AnyDesk(远程连接软件) v9.8.6 个人版",
@@ -1304,7 +1272,7 @@
       "isNew": true
     },
     {
-      "id": 47,
+      "id": 45,
       "url": "https://www.v2ex.com/t/1265775",
       "canonicalUrl": "https://www.v2ex.com/t/1265775",
       "title": "支付宝的 ai 中转站 注册送 2000 积分",
@@ -1320,7 +1288,7 @@
       "isNew": true
     },
     {
-      "id": 110,
+      "id": 107,
       "url": "https://www.ghxi.com/microsoftedgeportable.html",
       "canonicalUrl": "https://www.ghxi.com/microsoftedgeportable.html",
       "title": "Microsoft Edge v159.0.4402.70 便携增强版",
@@ -1336,7 +1304,7 @@
       "isNew": true
     },
     {
-      "id": 111,
+      "id": 108,
       "url": "https://www.ghxi.com/pcchrome.html",
       "canonicalUrl": "https://www.ghxi.com/pcchrome.html",
       "title": "Google Chrome v159.0.8154.113 正式版 离线安装包",
@@ -1352,7 +1320,7 @@
       "isNew": true
     },
     {
-      "id": 48,
+      "id": 46,
       "url": "https://www.v2ex.com/t/1265770",
       "canonicalUrl": "https://www.v2ex.com/t/1265770",
       "title": "🎉 IPPeak 住宅代理限时优惠：最高额外赠送 20%流量！",
@@ -1368,7 +1336,7 @@
       "isNew": true
     },
     {
-      "id": 112,
+      "id": 109,
       "url": "https://www.ghxi.com/chrome.html",
       "canonicalUrl": "https://www.ghxi.com/chrome.html",
       "title": "Google Chrome v159.0.8154.113 便携增强版",
@@ -1384,7 +1352,7 @@
       "isNew": true
     },
     {
-      "id": 100,
+      "id": 97,
       "url": "https://www.appinn.com/apple-account-china-region-change-90-days",
       "canonicalUrl": "https://www.appinn.com/apple-account-china-region-change-90-days",
       "title": "苹果进一步限制中国大陆 Apple 账户转区操作：双向 90 天冷却期",
@@ -1400,7 +1368,7 @@
       "isNew": true
     },
     {
-      "id": 113,
+      "id": 110,
       "url": "https://www.ghxi.com/arke.html",
       "canonicalUrl": "https://www.ghxi.com/arke.html",
       "title": "Arke(文件管理器) v0.14.0",
@@ -1416,7 +1384,7 @@
       "isNew": true
     },
     {
-      "id": 101,
+      "id": 98,
       "url": "https://www.appinn.com/eggs-261218",
       "canonicalUrl": "https://www.appinn.com/eggs-261218",
       "title": "本周赛博领鸡蛋（12.18~12.24）：《沙石镇时光》《The Dark Meadow》",
@@ -1432,7 +1400,7 @@
       "isNew": true
     },
     {
-      "id": 49,
+      "id": 47,
       "url": "https://www.v2ex.com/t/1265738",
       "canonicalUrl": "https://www.v2ex.com/t/1265738",
       "title": "帮朋友出 GPT plus 成品月抛号",
@@ -1448,7 +1416,7 @@
       "isNew": true
     },
     {
-      "id": 102,
+      "id": 99,
       "url": "https://www.appinn.com/windows-11-update-error-0x800f081f",
       "canonicalUrl": "https://www.appinn.com/windows-11-update-error-0x800f081f",
       "title": "10 月埋雷，12 月安全更新失败，微软建议用户重装系统[Windows 11]",
@@ -1464,7 +1432,7 @@
       "isNew": true
     },
     {
-      "id": 50,
+      "id": 48,
       "url": "https://www.v2ex.com/t/1265737",
       "canonicalUrl": "https://www.v2ex.com/t/1265737",
       "title": "ChatGPT Plus139 月 / Pro 订阅流程",
@@ -1480,7 +1448,7 @@
       "isNew": true
     },
     {
-      "id": 51,
+      "id": 49,
       "url": "https://www.v2ex.com/t/1265736",
       "canonicalUrl": "https://www.v2ex.com/t/1265736",
       "title": "[福利分享] 千条免费代理 IP 上线，能测速能筛选，分享出来给有需要的 V 友用",
@@ -1496,7 +1464,7 @@
       "isNew": true
     },
     {
-      "id": 52,
+      "id": 50,
       "url": "https://www.v2ex.com/t/1265734",
       "canonicalUrl": "https://www.v2ex.com/t/1265734",
       "title": "❄️ChinaPlay 游戏平台冬促开启！幸运轮盘回来了！转动，赢取奖品！数百折扣的游戏，低价的战争黎明 4 等你",
@@ -1512,7 +1480,7 @@
       "isNew": true
     },
     {
-      "id": 53,
+      "id": 51,
       "url": "https://www.v2ex.com/t/1265723",
       "canonicalUrl": "https://www.v2ex.com/t/1265723",
       "title": "DMIT 美西三网优化限时补货，有需要的赶紧上吧。",
@@ -1528,7 +1496,7 @@
       "isNew": true
     },
     {
-      "id": 114,
+      "id": 111,
       "url": "https://www.ghxi.com/bridge2027.html",
       "canonicalUrl": "https://www.ghxi.com/bridge2027.html",
       "title": "Adobe Bridge 2027 (17.0.2.16) 特别版",
@@ -1544,7 +1512,7 @@
       "isNew": true
     },
     {
-      "id": 115,
+      "id": 112,
       "url": "https://www.ghxi.com/bandizip.html",
       "canonicalUrl": "https://www.ghxi.com/bandizip.html",
       "title": "Bandizip(跨平台解压缩软件) v8.02 激活版",
@@ -1560,7 +1528,7 @@
       "isNew": true
     },
     {
-      "id": 116,
+      "id": 113,
       "url": "https://www.ghxi.com/weixin.html",
       "canonicalUrl": "https://www.ghxi.com/weixin.html",
       "title": "微信PC v4.2.1.56 官方版",
@@ -1576,7 +1544,7 @@
       "isNew": true
     },
     {
-      "id": 54,
+      "id": 52,
       "url": "https://www.v2ex.com/t/1265699",
       "canonicalUrl": "https://www.v2ex.com/t/1265699",
       "title": "做了个记录油耗、电耗和养车开销的 App，送年兑换码",
@@ -1592,7 +1560,7 @@
       "isNew": true
     },
     {
-      "id": 55,
+      "id": 53,
       "url": "https://www.v2ex.com/t/1265668",
       "canonicalUrl": "https://www.v2ex.com/t/1265668",
       "title": "兔子 AI",
@@ -1608,7 +1576,7 @@
       "isNew": true
     },
     {
-      "id": 56,
+      "id": 54,
       "url": "https://www.v2ex.com/t/1265663",
       "canonicalUrl": "https://www.v2ex.com/t/1265663",
       "title": "源头放货 福利继续 满血纯净 圣诞秒杀",
@@ -1624,7 +1592,7 @@
       "isNew": true
     },
     {
-      "id": 57,
+      "id": 55,
       "url": "https://www.v2ex.com/t/1265661",
       "canonicalUrl": "https://www.v2ex.com/t/1265661",
       "title": "少量云厂商 DeepSeek 官方资源 3 折 资源到货，官方链接+官方 KEY，不是中转",
@@ -1640,7 +1608,7 @@
       "isNew": true
     },
     {
-      "id": 58,
+      "id": 56,
       "url": "https://www.v2ex.com/t/1265650",
       "canonicalUrl": "https://www.v2ex.com/t/1265650",
       "title": "Sidrune AI 中转站：全球 100+企业客户，6.3 Astra 0.15 折（0.1x）｜企业/大户最高折扣 13.5%｜留言送 $3，抽$25",
@@ -1656,7 +1624,7 @@
       "isNew": true
     },
     {
-      "id": 59,
+      "id": 57,
       "url": "https://www.v2ex.com/t/1265646",
       "canonicalUrl": "https://www.v2ex.com/t/1265646",
       "title": "圣何塞 NTT 双 ISP 原生 IP，伪家宽 落地用的。回国普通线路，不适合直连。",
@@ -1672,7 +1640,7 @@
       "isNew": true
     },
     {
-      "id": 60,
+      "id": 58,
       "url": "https://www.v2ex.com/t/1265637",
       "canonicalUrl": "https://www.v2ex.com/t/1265637",
       "title": "我做了一款 iPhone 照片日记 App，叫 HoMoment 上线了",
@@ -1688,7 +1656,7 @@
       "isNew": true
     },
     {
-      "id": 61,
+      "id": 59,
       "url": "https://www.v2ex.com/t/1265628",
       "canonicalUrl": "https://www.v2ex.com/t/1265628",
       "title": "圣诞礼物提前发！Proxy001 6 个 1GB CDK 免费送，1 亿 + 住宅 IP/$0.55/GB 起，每号限 1 个",
@@ -1704,7 +1672,7 @@
       "isNew": true
     },
     {
-      "id": 62,
+      "id": 60,
       "url": "https://www.v2ex.com/t/1265597",
       "canonicalUrl": "https://www.v2ex.com/t/1265597",
       "title": "[送码] 自建 AI 生图站 & API，低至 0.01 元/张，放一批体验码",
@@ -1720,7 +1688,7 @@
       "isNew": true
     },
     {
-      "id": 63,
+      "id": 61,
       "url": "https://www.v2ex.com/t/1265592",
       "canonicalUrl": "https://www.v2ex.com/t/1265592",
       "title": "做了一个同时展示所有 GSC 网站的工具",
@@ -1736,7 +1704,7 @@
       "isNew": true
     },
     {
-      "id": 64,
+      "id": 62,
       "url": "https://www.v2ex.com/t/1265589",
       "canonicalUrl": "https://www.v2ex.com/t/1265589",
       "title": "🎁 ChatGPT Plus/Pro 稳定个人账户充值",
@@ -1752,7 +1720,7 @@
       "isNew": true
     },
     {
-      "id": 65,
+      "id": 63,
       "url": "https://www.v2ex.com/t/1265575",
       "canonicalUrl": "https://www.v2ex.com/t/1265575",
       "title": "[送 60 枚码] Wink 1.0：原生轻量级 macOS 键盘流工作区工具（按窗秒切 / 固定槽位 / 局部盯屏）",
@@ -1768,7 +1736,7 @@
       "isNew": true
     },
     {
-      "id": 66,
+      "id": 64,
       "url": "https://www.v2ex.com/t/1265574",
       "canonicalUrl": "https://www.v2ex.com/t/1265574",
       "title": "抽奖：送一个 +1 美国🇺🇸 Telegram 账号，今天下午 6 点开奖",
@@ -1784,7 +1752,7 @@
       "isNew": true
     },
     {
-      "id": 67,
+      "id": 65,
       "url": "https://www.v2ex.com/t/1265567",
       "canonicalUrl": "https://www.v2ex.com/t/1265567",
       "title": "GPT6.3Astra 上线 plus139",
@@ -1800,7 +1768,7 @@
       "isNew": true
     },
     {
-      "id": 68,
+      "id": 66,
       "url": "https://www.v2ex.com/t/1265553",
       "canonicalUrl": "https://www.v2ex.com/t/1265553",
       "title": "云厂商 DeepSeek-v4.1-flash-1214 官 KEY 资源 输入 5 毛 输出 2 块",
@@ -1816,7 +1784,7 @@
       "isNew": true
     },
     {
-      "id": 69,
+      "id": 67,
       "url": "https://www.v2ex.com/t/1265536",
       "canonicalUrl": "https://www.v2ex.com/t/1265536",
       "title": "AWS 亚马逊云账号 / 谷歌云账号免绑卡极速开号，支持 USDT 充美金！",
@@ -1832,7 +1800,7 @@
       "isNew": true
     },
     {
-      "id": 70,
+      "id": 68,
       "url": "https://www.v2ex.com/t/1265535",
       "canonicalUrl": "https://www.v2ex.com/t/1265535",
       "title": "AI 网吧全新升级，提供 Claude Team 席位，访问 aicafe.work，给 V 友送 10 个免费试用名额，先到先得",
@@ -1848,7 +1816,7 @@
       "isNew": true
     },
     {
-      "id": 71,
+      "id": 69,
       "url": "https://www.v2ex.com/t/1265533",
       "canonicalUrl": "https://www.v2ex.com/t/1265533",
       "title": "聊聊我做的 AI 账号比价导航站",
@@ -1864,7 +1832,7 @@
       "isNew": true
     },
     {
-      "id": 72,
+      "id": 70,
       "url": "https://www.v2ex.com/t/1265528",
       "canonicalUrl": "https://www.v2ex.com/t/1265528",
       "title": "[内测福利再放送]纯血中转站：最高送￥10🎁GPT 6.3 Astra 折后 0.0765x！(Claude 0 注入/Gemini 新上架/美元计价）",
@@ -1880,7 +1848,7 @@
       "isNew": true
     },
     {
-      "id": 103,
+      "id": 100,
       "url": "https://www.appinn.com/immich-3-4-3-rce-security-update",
       "canonicalUrl": "https://www.appinn.com/immich-3-4-3-rce-security-update",
       "title": "自建相册 Immich 紧急安全更新：上传图片可能触发远程代码执行漏洞",
@@ -1896,7 +1864,7 @@
       "isNew": true
     },
     {
-      "id": 73,
+      "id": 71,
       "url": "https://www.v2ex.com/t/1265517",
       "canonicalUrl": "https://www.v2ex.com/t/1265517",
       "title": "Zenlayer 圣诞返现：12/17–12/31 下单，满 $10 返 $20，累计最高返 $200",
@@ -1912,7 +1880,7 @@
       "isNew": true
     },
     {
-      "id": 74,
+      "id": 72,
       "url": "https://www.v2ex.com/t/1265510",
       "canonicalUrl": "https://www.v2ex.com/t/1265510",
       "title": "最后三天！IPFLY 单笔最高送$1,200，做跨境和采集的别错过",
@@ -1928,23 +1896,7 @@
       "isNew": true
     },
     {
-      "id": 75,
-      "url": "https://www.v2ex.com/t/1265505",
-      "canonicalUrl": "https://www.v2ex.com/t/1265505",
-      "title": "一年一度的招商银行集喵活动开始了, 想请 v 友助力一下",
-      "summary": "",
-      "category": "其他",
-      "sourceId": "v2ex",
-      "sourceName": "V2EX推广",
-      "publishedAt": 1797497349000,
-      "expiresAt": null,
-      "publishedLabel": "2026-12-17 16:49",
-      "expiresLabel": null,
-      "expiresSoon": false,
-      "isNew": true
-    },
-    {
-      "id": 104,
+      "id": 101,
       "url": "https://www.appinn.com/typora-2-0-beta-5-download",
       "canonicalUrl": "https://www.appinn.com/typora-2-0-beta-5-download",
       "title": "Typora 2.0 Beta 开放下载，未来还将支持 iOS 和 Android",
@@ -1960,7 +1912,7 @@
       "isNew": true
     },
     {
-      "id": 117,
+      "id": 114,
       "url": "https://www.iplaysoft.com/qwenwork.html",
       "canonicalUrl": "https://www.iplaysoft.com/qwenwork.html",
       "title": "免费领取：千问办公 30 天 AI Agent 会员羊毛！到期换号还可继续白嫖",
@@ -1976,7 +1928,7 @@
       "isNew": true
     },
     {
-      "id": 105,
+      "id": 102,
       "url": "https://www.appinn.com/the-end-of-annas-archive",
       "canonicalUrl": "https://www.appinn.com/the-end-of-annas-archive",
       "title": "安娜的档案或将永久关闭：7200 万本电子书、2.4 亿篇论文、1100 TB 文件",
@@ -1992,7 +1944,7 @@
       "isNew": true
     },
     {
-      "id": 106,
+      "id": 103,
       "url": "https://www.appinn.com/maghue-macbook-magsafe-led-light",
       "canonicalUrl": "https://www.appinn.com/maghue-macbook-magsafe-led-light",
       "title": "MagHue – 自定义 MacBook 的 MagSafe 磁吸充电线指示灯：绿色、橙色，还能定时控制开关",
@@ -2008,7 +1960,7 @@
       "isNew": true
     },
     {
-      "id": 118,
+      "id": 115,
       "url": "https://www.iplaysoft.com/ios.html",
       "canonicalUrl": "https://www.iplaysoft.com/ios.html",
       "title": "苹果最新 iOS 27.3 正式版 / iPadOS 固件 IPSW 全套官方下载地址 (升级 iPhone iPad 系统)",
@@ -2024,7 +1976,7 @@
       "isNew": true
     },
     {
-      "id": 119,
+      "id": 116,
       "url": "https://www.iplaysoft.com/news/6671",
       "canonicalUrl": "https://www.iplaysoft.com/news/6671",
       "title": "双 12 大促 6 折起！Fences 7 / Start11 / Unfold / Groupy 等…",
